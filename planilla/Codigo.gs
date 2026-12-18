@@ -15,7 +15,7 @@ const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFz
 
 const TZ = 'America/Argentina/Buenos_Aires';
 const AFORO = 1500;
-const FECHA_EVENTO = new Date('2026-12-25T00:00:00-03:00');
+const FECHA_EVENTO = new Date('2026-12-26T00:00:00-03:00');
 
 const C = {
   tinta: '#0f172a', texto: '#334155', suave: '#64748b', linea: '#e2e8f0', fondo: '#f8fafc',
