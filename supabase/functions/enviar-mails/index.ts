@@ -13,7 +13,7 @@ import nodemailer from "npm:nodemailer@6.9.16";
 
 const EVENTO = {
   nombre: "Eventos X",
-  fechaTexto: "Viernes 18 de diciembre",
+  fechaTexto: "Viernes 25 de diciembre",
   hora: "00:00 hs",
   lugar: "Club Ciudad de Buenos Aires",
   direccion: "Av. del Libertador 7501, Núñez, CABA",
