@@ -13,8 +13,8 @@ import nodemailer from "npm:nodemailer@6.9.16";
 
 const EVENTO = {
   nombre: "Eventos X",
-  fechaTexto: "Viernes 25 de diciembre",
-  hora: "00:00 hs",
+  fechaTexto: "Noche del viernes 25 de diciembre",
+  hora: "00:00 hs (ya sábado 26)",
   lugar: "Club Ciudad de Buenos Aires",
   direccion: "Av. del Libertador 7501, Núñez, CABA",
   edadMinima: 21,
